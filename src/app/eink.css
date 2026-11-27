@@ -119,6 +119,7 @@
 .dock-glass { background: #e3e8df; box-shadow: 3px 3px 0 #526b7a; }
 .project-art { background-color: #e9ddba; }
 .project-teya .project-art { background-color: #d4e1d4; }
+.project-call .project-art { background-color: #ead8d4; }
 .reader-shell { background: var(--paper); }
 .reader-sidebar { background: #dce5e5; border-color: var(--hair); }
 .reader-toolbar { background: #e1e8df; border-color: var(--hair); }

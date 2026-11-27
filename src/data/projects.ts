@@ -43,6 +43,22 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: 'call-companion',
+    name: 'Call Companion',
+    type: 'voice AI 📞',
+    tagStyle: 'accent',
+    status: 'active',
+    summary: 'a phone agent that texts you a link mid-call, then shares the screen with you',
+    details: [
+      { label: 'name',   content: 'Call Companion', style: 'warm' },
+      { label: 'type',   content: 'voice agent framework  ·  Python / Pipecat', style: 'muted' },
+      { label: 'status', content: 'active', style: 'success' },
+      { label: '',       content: 'Calls are great for talking and terrible for picking between six time slots or spelling an email. The agent texts a link mid-call; say it, tap it or type it, and the call and the page stay in step.', style: 'default' },
+      { label: '',       content: 'Each conversation is a few pages of YAML. Claude Code writes them for you.', style: 'muted' },
+      { label: 'code',   content: 'github.com/adgapar/multi-modal-agent-framework', style: 'accent', href: 'https://github.com/adgapar/multi-modal-agent-framework' },
+    ],
+  },
+  {
     id: 'blog',
     name: 'the blog',
     type: 'writing 🌍',

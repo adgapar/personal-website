@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     template: "%s — adilet",
   },
   description:
-    "Adilet Gaparov — founding AI engineer at Orbio AI, building AI products and the systems behind them. Writing about AI reliability, agents, and building in public.",
+    "Adilet Gaparov — AI Lead and founding AI engineer at Orbio AI, building AI products and the systems behind them. Writing about AI reliability, agents, and building in public.",
   alternates: {
     types: {
       "text/markdown": "/llms.txt",

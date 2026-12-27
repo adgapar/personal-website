@@ -83,6 +83,8 @@ const updatesBlock: SessionBlock = {
   mdHeading: 'updates',
   lines: [],
     log: { entries: [
+      { date: '2027-01', tag: 'work', content: 'Promoted to AI Lead at Orbio AI.' },
+      { date: '2026-09', tag: 'life', content: 'Welcomed our third son. Now a family of five.' },
       { date: '2026-07', tag: 'writing', content: 'What kind of poker player is an AI?', href: 'https://theworkingprototype.substack.com/p/what-kind-of-poker-player-is-an-ai' },
       { date: '2026-06', tag: 'writing', content: 'Riding the wave', href: '/blog/riding-the-wave' },
       { date: '2026-02', tag: 'talk', content: '10,000 interviews without a human 🇰🇿', href: 'https://www.youtube.com/watch?v=_5IoO2fA1FM' },
@@ -99,7 +101,7 @@ export const homeSession: SessionBlock[] = [
     lines: [
       { content: 'Adilet Gaparov · Adi', style: 'warm' },
       { content: profile.bio, style: 'default' },
-      { content: 'From Kazakhstan 🇰🇿. At home in Elche 🇪🇸 with my family of four.', style: 'muted' },
+      { content: 'From Kazakhstan 🇰🇿. At home in Elche 🇪🇸 with my family of five.', style: 'muted' },
     ],
   },
   {
@@ -145,7 +147,7 @@ export const cvSession: SessionBlock[] = [
     cmd: 'cat background.txt',
     mdHeading: 'background',
     lines: [
-      { content: 'Cloud at Microsoft, ML at Volvo Cars, software and risk models at Capchase. Now I’m a founding AI engineer at Orbio AI, building AI products and the systems behind them.', style: 'quote' },
+      { content: 'Cloud at Microsoft, ML at Volvo Cars, software and risk models at Capchase. Now I’m AI Lead at Orbio AI, where I joined as the founding AI engineer, building AI products and the systems behind them.', style: 'quote' },
     ],
   },
   {
@@ -154,7 +156,7 @@ export const cvSession: SessionBlock[] = [
     lines: [],
     list: {
       items: [
-        { title: 'Founding AI Engineer', tag: 'Orbio AI 🇪🇸',      tagStyle: 'accent', meta: 'Apr 2025 –',     status: 'current' },
+        { title: 'AI Lead · Founding AI Engineer', tag: 'Orbio AI 🇪🇸',      tagStyle: 'accent', meta: 'Apr 2025 –',     status: 'current' },
         { title: 'Global Mentor',        tag: 'IE University 🇪🇸', tagStyle: 'warm',   meta: 'Jul 2023 –',   status: 'current' },
         { title: 'Software Engineer',    tag: 'Capchase 🇪🇸',      tagStyle: 'accent', meta: 'Apr 2022–2025', status: 'past' },
         { title: 'Bootcamp Instructor',  tag: 'outpeer.kz 🌍',     tagStyle: 'warm',   meta: 'Aug 2022–2025', status: 'past' },

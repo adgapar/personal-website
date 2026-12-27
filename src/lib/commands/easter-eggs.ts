@@ -175,7 +175,7 @@ registerCommand({
   hidden: true,
   type: 'output',
   handler: () =>
-    egg('adilet gaparov. founding ai engineer. digital nomad. dad. kazakh. 24 countries and counting.'),
+    egg('adilet gaparov. ai lead and founding ai engineer. occasional writer. digital nomad. dad of three. kazakh. 24 countries and counting.'),
 })
 
 registerCommand({
@@ -329,7 +329,7 @@ registerCommand({
         { content: 'ADILET(1)                    User Commands                   ADILET(1)', style: 'dim' },
         { content: '', style: 'muted' },
         { content: 'NAME', style: 'warm' },
-        { content: '     adilet — founding AI engineer, occasional teacher', style: 'default' },
+        { content: '     adilet — AI lead and founding AI engineer, occasional writer', style: 'default' },
         { content: '', style: 'muted' },
         { content: 'SYNOPSIS', style: 'warm' },
         { content: '     adilet [--agents] [--voice] [--reliability] [--in-public]', style: 'default' },

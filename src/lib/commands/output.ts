@@ -120,7 +120,7 @@ registerCommand({
       DIVIDER,
       { content: '  work history', style: 'accent' },
       DIVIDER,
-      { content: '  Founding AI Engineer', style: 'warm' },
+      { content: '  AI Lead · Founding AI Engineer', style: 'warm' },
       { content: '  Orbio AI                                2024 – present', style: 'muted' },
       { content: '  Building AI products and the systems behind them.', style: 'default' },
       { content: '', style: 'default' },

@@ -13,11 +13,11 @@ export const jobs: Job[] = [
     id: 'orbio',
     name: 'Orbio AI',
     details: [
-      { label: 'role',    content: 'Founding AI Engineer', style: 'warm' },
+      { label: 'role',    content: 'AI Lead · Founding AI Engineer', style: 'warm' },
       { label: 'company', content: 'Orbio AI', style: 'default' },
       { label: 'period',  content: 'Apr 2025 – present', style: 'muted' },
       { label: 'where',   content: 'Madrid', style: 'muted' },
-      { label: 'status',  content: 'current', style: 'success' },
+      { label: 'status',  content: 'current  ·  promoted Jan 2027', style: 'success' },
       D,
       { label: '',        content: 'Creating AI agents in the HR space: recruitment & onboarding.', style: 'default' },
     ],

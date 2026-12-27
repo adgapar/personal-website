@@ -29,7 +29,7 @@ const LINES: Line[] = [
   { label: 'Firmware', value: 'MSc  ·  IE Madrid 2020  ·  top of class', style: 'ok' },
   { label: 'Locales', value: 'kk · ru · en · fr · es', style: 'ok' },
   { label: 'Volumes mounted', value: '/microsoft  /volvo_cars  /capchase  /orbio_ai', style: 'ok' },
-  { label: 'Root filesystem', value: '/elche  ·  family of four', style: 'ok' },
+  { label: 'Root filesystem', value: '/elche  ·  family of five', style: 'ok' },
   { label: 'Starting session', value: 'ready when you are', style: 'ok' },
 ]
 

@@ -47,14 +47,14 @@ function SampleText() {
       </div>
       <div className="flex gap-3">
         <span className="w-20 text-[var(--dim)]">role</span>
-        <span className="text-[var(--warm)]">Founding AI Engineer</span>
+        <span className="text-[var(--warm)]">AI Lead · Founding AI Engineer</span>
       </div>
       <div className="flex gap-3">
         <span className="w-20 text-[var(--dim)]">location</span>
         <span className="text-[var(--fg)]">Elche, Spain</span>
       </div>
       <div className="mt-4 border-l border-[var(--border)] pl-4 text-[var(--fg)]">
-        Founding AI engineer at Orbio AI. I build AI products and the systems
+        AI Lead and founding AI engineer at Orbio AI. I build AI products and the systems
         behind them.
       </div>
       <div className="pt-2 text-[var(--muted)]">

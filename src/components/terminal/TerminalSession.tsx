@@ -530,7 +530,7 @@ export default function TerminalSession({
         </div>
       ) : (
         // A 144px portrait beside the labels leaves 146px for the text on a
-        // phone, which is narrower than "Founding AI Engineer". It goes above
+        // phone, which is narrower than "AI Lead · Founding AI Engineer". It goes above
         // them instead, and the labels get the full width.
         <div
           className={
